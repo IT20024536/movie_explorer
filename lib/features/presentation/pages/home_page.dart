@@ -66,7 +66,7 @@ class _HomePageState extends State<HomePage> {
                 crossAxisCount: 2,
                 mainAxisSpacing: 8,
                 crossAxisSpacing: 8,
-                childAspectRatio: 0.6, // taller cards to show half of next row
+                childAspectRatio: 0.6,
               ),
               itemBuilder: (context, index) {
                 final movie = movies[index];
